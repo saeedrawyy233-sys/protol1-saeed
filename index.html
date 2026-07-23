@@ -1,0 +1,213 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سعيد محمد - Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+  *{font-family:'Cairo',sans-serif;scroll-behavior:smooth}
+  body{background:#0a0a0f;color:#fff;overflow-x:hidden}
+  .glow{box-shadow:0 0 40px rgba(59,130,246,0.4)}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+  .float{animation:float 3s ease-in-out infinite}
+  @keyframes fadeInUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+  .fade{opacity:0;animation:fadeInUp 1s ease forwards}
+  .nav-link{position:relative}
+  .nav-link::after{content:'';position:absolute;width:0;height:2px;bottom:-5px;right:0;background:#3b82f6;transition:0.3s}
+  .nav-link:hover::after{width:100%}
+  input,select,textarea{background:#111827;border:2px solid #1e3a8a}
+  input:focus,select:focus,textarea:focus{border-color:#3b82f6;outline:none;box-shadow:0 0 10px #3b82f6}
+  .one{color: #fff;}
+  .tow{color: #fff;}
+  .three{color: #fff;}
+  .fore{color: #1e3a8a;}
+  button{width: 90PX; background-color: #3b82f6;}
+ </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-xl border-b border-blue-500/20">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-blue-400">S A E E D <span class="tow">F</span> R O N T E <span class="three">N</span> D</h1>
+    <div class="flex gap-8">
+      <a href="#home" class="nav-link hover:text-blue-400">HOME</a>
+      <a href="#about" class="nav-link hover:text-blue-400">ABOUT</a>
+      <a href="#projects" class="nav-link hover:text-blue-400">PORTFOLIO</a>
+      <a href="#contact" class="nav-link hover:text-blue-400">CONECT</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Home -->
+<section id="home" class="pt-32 px-6 max-w-7xl mx-auto min-h-screen fade">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <p class="text-blue-400 mb-2">WELCOM</p>
+      <h2 class="text-6xl font-black mb-4">
+        Frontend <span class="text-blue-400">Developer</span>
+      </h2>
+      <p class="text-gray-400 mb-4 text-xl">طالب شبكات واتصالات</p>
+      <p class="text-gray-300 mb-8 leading-loose">
+        ببني مواقع مبتكرة، عملية، وسهلة الاستخدام. ده تركيزي الاساسي
+      </p>
+      <div class="flex gap-4">
+        <a href="#projects" class="bg-blue-600 px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition">شوف شغلي ↓</a>
+        <a href="#contact" class="border-2 border-blue-600 px-8 py-4 rounded-lg font-bold hover:bg-blue-600 transition">كلمني</a>
+      </div>
+    </div>
+
+    <!-- الفيديو هنا -->
+    <div class="relative w-full h-[470px] rounded-2x1 overflow-hidden glow fade">
+      <video autoplay muted loop playsinline class="w-full h-full object-cover">
+        <source src="WhatsApp Video 2026-07-23 at 6.42.16 PM.mp4" type="video/mp4">
+      </video>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+    </div>
+  </div>
+</section>
+   </div>
+</section>
+
+<!-- About -->
+<section id="about" class="pt-32 px-6 max-w-7xl mx-auto min-h-screen">
+  <h2 class="text-center text-5xl font-black mb-2">A B O U <span class="fore">T</span> T O M E</h2>
+  <p class="text-center text-gray-400 mb-16">بحول الافكار لتجارب رقمية</p>
+  
+  <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+    <div>
+      <h3 class="text-4xl mb-4">I,M  <span class="text-blue-400"> SAEED  MOH<span class="one">A</span>MED  SAEED</span></h3>
+      <p class="text-gray-300 mb-6 leading-loose">
+        مطور واجهات امامية محترف. بعمل مواقع سريعة ومتجاوبة باستخدام HTML, CSS, JavaScript, React
+        هدفي اطلعلك موقع يبهر العملاء بتوعك
+      </p>
+      <div class="flex gap-4">
+        <a href="https://www.facebook.com/frontendsaeedmohamed" class="bg-blue-600 px-6 py-3 rounded-lg font-bold">Fesebook</a>
+        <a href="https://www.Inestegram.com/saee55142" class="border-2 border-blue-600 px-6 py-3 rounded-lg font-bold">Inestegram</a>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="w-80 h-80 mx-auto rounded-full border-4 border-blue-500 overflow-hidden glow">
+        <img src="WhatsApp Image 2026-07-23 at 7.22.03 PM.jpeg" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="grid grid-cols-3 gap-6">
+    <div class="bg-blue-950/50 p-8 rounded-2xl border-blue-500/20 text-center">
+      <h4 class="text-5xl font-black text-blue-400 mb-2">15</h4>
+      <p class="text-gray-400 text-lg">مشروع</p>
+    </div>
+    <div class="bg-blue-950/50 p-8 rounded-2xl border-blue-500/20 text-center">
+      <h4 class="text-5xl font-black text-blue-400 mb-2">1</h4>
+      <p class="text-gray-400 text-lg">شهادة</p>
+    </div>
+    <div class="bg-blue-950/50 p-8 rounded-2xl border-blue-500/20 text-center">
+      <h4 class="text-5xl font-black text-blue-400 mb-2">2</h4>
+      <p class="text-gray-400 text-lg">سنين خبرة</p>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="pt-32 px-6 max-w-7xl mx-auto min-h-screen">
+  <h2 class="text-center text-5xl font-black mb-16">اعمالي</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-blue-950/30 p-6 rounded-2xl border border-blue-500/20 hover:scale-105 transition">
+      <h3 class="text-2xl font-bold text-blue-400 mb-3">موقع شركة</h3>
+      <p class="text-gray-400">موقع رسمي بشركة بتقنيات حديثة وانيميشن</p>
+    </div>
+    <div class="bg-blue-950/30 p-6 rounded-2xl border-blue-500/20 hover:scale-105 transition">
+      <h3 class="text-2xl font-bold text-blue-400 mb-3">متجر الكتروني</h3>
+      <p class="text-gray-400">متجر كامل بتصميم فخم ونظام دفع</p>
+    </div>
+    <div class="bg-blue-950/30 p-6 rounded-2xl border border-blue-500/20 hover:scale-105 transition">
+      <h3 class="text-2xl font-bold text-blue-400 mb-3">بورتفوليو 3D</h3>
+      <p class="text-gray-400">بورتفوليو تفاعلي بمكعبات 3D</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form -->
+<section id="contact" class="pt-32 px-6 max-w-4xl mx-auto pb-20">
+  <h2 class="text-center text-5xl font-black mb-2">اطلب شغلك</h2>
+  <p class="text-center text-gray-400 mb-12">سيب بياناتك وهكلمك في خلال 24 ساعة</p>
+
+  <form class="bg-blue-950/30 p-10 rounded-2xl border border-blue-500/20">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div>
+        <label class="block mb-2">الاسم</label>
+        <input type="text" placeholder="اكتب اسمك" class="w-full p-4 rounded-lg">
+      </div>
+      <div>
+        <label class="block mb-2">السن</label>
+        <input type="number" placeholder="السن" class="w-full p-4 rounded-lg">
+      </div>
+    </div>
+    
+    <div class="mt-6">
+      <label class="block mb-2">الرقم</label>
+      <input type="tel" placeholder="01xxxxxxxxx" class="w-full p-4 rounded-lg">
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-6">
+      <div>
+        <label class="block mb-2">المكان</label>
+        <input type="text" placeholder="المحافظة" class="w-full p-4 rounded-lg">
+      </div>
+      <div>
+        <label class="block mb-2">المنطقة</label>
+        <input type="text" placeholder="المدينة/المنطقة" class="w-full p-4 rounded-lg">
+      </div>
+    </div>
+
+    <div class="mt-6">
+      <label class="block mb-2">العنوان بالتفصيل</label>
+      <input type="text" placeholder="الشارع ورقم البيت" class="w-full p-4 rounded-lg">
+    </div>
+
+    <div class="mt-6">
+      <label class="block mb-2">عايز ايه؟</label>
+      <select class="w-full p-4 rounded-lg">
+        <option>اختار نوع الموقع</option>
+        <option>صفحة واحدة Landing Page</option>
+        <option>موقع كامل 5 صفحات</option>
+        <option>متجر الكتروني</option>
+      </select>
+    </div>
+
+    <div class="mt-6">
+      <label class="block mb-2">التفاصيل</label>
+      <textarea rows="5" placeholder="اكتب تفاصيل المشروع" class="w-full p-4 rounded-lg"></textarea>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="mt-6">
+      <label class="block mb-2">web-site-in-gogel-maps</label>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.0!2d30.0!3d30.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sEgypt!5e0!3m2!1sen!2seg!4v0" 
+      width="100%" height="300" style="border:0;border-radius:12px" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <button><a href="https://web.whatsapp.com/201221823684">S E N D </a></button>
+  </form>
+</section>
+
+<footer class="text-center py-10 text-gray-500 border-t border-blue-500/20">
+  © 2026 Saeed. All Rights Reserved.
+</footer>
+
+<script>
+// انيميشن الظهور عند السكرول
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.style.opacity=1}
+  })
+})
+document.querySelectorAll('section').forEach(s=>observer.observe(s))
+</script>
+ 
+ </body>
+</html>
